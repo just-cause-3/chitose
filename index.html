@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitose Is in the Ramune Bottle – Characters & World</title>
+    <meta name="description" content="Official character encyclopedia for the anime Chitose Is in the Ramune Bottle. Explore the personalities, backgrounds, and relationships of Team Chitose.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">ChiraMune<span>.wiki</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#characters">Characters</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in">Chitose Is in the Ramune Bottle</h1>
+            <p class="subtitle fade-in delay-1">"A single gulp of summer, a lifetime of memories."</p>
+            <p class="description fade-in delay-2">Explore the intricate social hierarchies and heartfelt relationships of Fujishi High's elite 'Team Chitose'.</p>
+            <a href="#characters" class="cta-button fade-in delay-3">Start Exploring</a>
+        </div>
+    </section>
+
+    <!-- Characters Index -->
+    <section id="characters" class="section">
+        <div class="container">
+            <h2 class="section-title">The Top Caste</h2>
+            <div id="character-grid" class="grid">
+                <!-- Data will be injected here via scripts.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Character Details Modal/Overlay -->
+    <div id="detail-overlay" class="overlay hidden">
+        <div class="detail-container">
+            <button id="close-detail" class="close-btn">&times;</button>
+            <div id="detail-content">
+                <!-- Content will be injected dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section alternate">
+        <div class="container">
+            <h2 class="section-title">About the World</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p id="anime-overview"></p>
+                    <h3>Core Themes</h3>
+                    <ul id="theme-list" class="tag-list"></ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ChiraMune Fandom Project. All character names and details are based on the light novel and anime series <em>Chitose Is in the Ramune Bottle</em>.</p>
+            <p class="disclaimer">Non-commercial fan-made encyclopedia. Not affiliated with feel. or GAGAGA Bunko.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
